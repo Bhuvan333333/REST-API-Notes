@@ -1,9 +1,11 @@
+require("dotenv").config()
 const mongoose = require("mongoose")
 
 //connecting the Database
 const databaseConnection = async ()=>{
     try{
-        mongoose.connect("mongodb+srv://bhuvanprakashreddy333333:bhuvanprakashreddy333333@cluster1.945numm.mongodb.net/").then(()=>{
+        mongoose.connect(process.env.MONGOSE_URL
+        ).then(()=>{
             console.log("Connected to MangoDB");
             
         })
